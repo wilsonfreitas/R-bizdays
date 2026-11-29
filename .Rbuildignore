@@ -19,3 +19,4 @@ data-raw
 issue_108.R
 ^\.gitattributes$
 ^CLAUDE\.md$
+^cran-comments\.md$

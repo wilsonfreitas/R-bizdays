@@ -29,8 +29,9 @@ operations and handle the recycle rule.
 \seealso{
 Useful links:
 \itemize{
-  \item \url{http://wilsonfreitas.github.io/R-bizdays/}
+  \item \url{https://wilsonfreitas.github.io/R-bizdays/}
   \item \url{https://github.com/wilsonfreitas/R-bizdays}
+  \item Report bugs at \url{https://github.com/wilsonfreitas/R-bizdays/issues}
 }
 
 }
