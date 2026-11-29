@@ -21,3 +21,4 @@ issue_108.R
 ^CLAUDE\.md$
 ^cran-comments\.md$
 ^revdep$
+^CRAN-SUBMISSION$
