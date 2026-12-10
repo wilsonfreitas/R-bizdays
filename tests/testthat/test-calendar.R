@@ -516,6 +516,11 @@ test_that("it should return an empty vector for a single element vector", {
   expect_equal(bizdiff("2017-01-02", "Brazil/ANBIMA"), numeric())
 })
 
+test_that("it should return an empty vector for an empty date vector", {
+  expect_identical(bizdiff(as.Date(character()), "Brazil/ANBIMA"), numeric())
+  expect_identical(bizdiff(character(), "Brazil/ANBIMA"), numeric())
+})
+
 context("import and export calendar")
 
 test_that("it should export a calendar", {
