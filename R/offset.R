@@ -60,6 +60,9 @@ offset.default <- add.bizdays.default
 add.bizdays.Date <- function(dates, n,
                              cal = bizdays.options$get("default.calendar")) {
   cal <- check_calendar(cal)
+  if (length(dates) == 0L || length(n) == 0L) {
+    return(dates[0])
+  }
   if (!any(dates >= cal$start.date & dates <= cal$end.date)) {
     stop("Given date out of range.")
   }

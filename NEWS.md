@@ -1,5 +1,7 @@
 # bizdays (development version)
 
+  * BUG: empty date vectors raised "Given date out of range." Now `bizdiff()` (#130, @cgn2shs), `is.bizday()`, `offset()`, `bizseq()`, `bizdays()` and the `adjust.*` functions return an empty result. `bizdays()` and `offset()` also return an empty result when only one of their arguments is empty, like R arithmetic does (#131).
+
 # bizdays 1.0.19
 
   * New function `missing_bizdays()`: returns the business days missing in a sequence of dates (#67).

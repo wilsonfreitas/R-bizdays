@@ -34,6 +34,9 @@ bizseq.Date <- function(from, to,
                         cal = bizdays.options$get("default.calendar")) {
   to <- to_date(to)
   cal <- check_calendar(cal)
+  if (length(from) == 0L || length(to) == 0L) {
+    return(from[0])
+  }
   if (!any(from >= cal$start.date & from <= cal$end.date)) {
     stop("Given date out of range.")
   }

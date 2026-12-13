@@ -58,7 +58,7 @@ adjust.next.default <- function(dates,
 adjust.next.Date <- function(dates,
                              cal = bizdays.options$get("default.calendar")) {
   cal <- check_calendar(cal)
-  if (!any(dates >= cal$start.date & dates <= cal$end.date)) {
+  if (length(dates) > 0L && !any(dates >= cal$start.date & dates <= cal$end.date)) {
     stop("Given date out of range.")
   }
   dates <- as.integer(dates)
@@ -97,7 +97,7 @@ modified.following.Date <- function(dates,
                                       "default.calendar"
                                     )) {
   cal <- check_calendar(cal)
-  if (!any(dates >= cal$start.date & dates <= cal$end.date)) {
+  if (length(dates) > 0L && !any(dates >= cal$start.date & dates <= cal$end.date)) {
     stop("Given date out of range.")
   }
   dates <- as.integer(dates)
@@ -132,7 +132,7 @@ adjust.previous.Date <- function(dates,
                                    "default.calendar"
                                  )) {
   cal <- check_calendar(cal)
-  if (!any(dates >= cal$start.date & dates <= cal$end.date)) {
+  if (length(dates) > 0L && !any(dates >= cal$start.date & dates <= cal$end.date)) {
     stop("Given date out of range.")
   }
   dates <- as.integer(dates)
@@ -167,7 +167,7 @@ modified.preceding.Date <- function(dates,
                                       "default.calendar"
                                     )) {
   cal <- check_calendar(cal)
-  if (!any(dates >= cal$start.date & dates <= cal$end.date)) {
+  if (length(dates) > 0L && !any(dates >= cal$start.date & dates <= cal$end.date)) {
     stop("Given date out of range.")
   }
   dates <- as.integer(dates)

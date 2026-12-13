@@ -521,6 +521,25 @@ test_that("it should return an empty vector for an empty date vector", {
   expect_identical(bizdiff(character(), "Brazil/ANBIMA"), numeric())
 })
 
+test_that("it should return an empty result for empty date vectors (#131)", {
+  cal <- "Brazil/ANBIMA"
+  e <- as.Date(character())
+  d <- as.Date("2024-01-02")
+  expect_identical(is.bizday(e, cal), logical())
+  expect_identical(is.bizday(character(), cal), logical())
+  expect_identical(offset(e, 1, cal), e)
+  expect_identical(offset(d, integer(), cal), e)
+  expect_identical(adjust.next(e, cal), e)
+  expect_identical(adjust.previous(e, cal), e)
+  expect_identical(modified.following(e, cal), e)
+  expect_identical(modified.preceding(e, cal), e)
+  expect_identical(bizseq(e, d, cal), e)
+  expect_identical(bizseq(d, e, cal), e)
+  expect_identical(bizdays(e, d, cal), numeric())
+  expect_identical(bizdays(d, e, cal), numeric())
+  expect_identical(bizdays(e, e, cal), numeric())
+})
+
 context("import and export calendar")
 
 test_that("it should export a calendar", {
