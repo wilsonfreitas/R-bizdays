@@ -67,7 +67,7 @@
 <h2 class="page-header" data-toc-text="development version" id="bizdays-development-version">bizdays (development version)<a class="anchor" aria-label="anchor" href="#bizdays-development-version"></a></h2>
 </div>
     <div class="section level2">
-<h2 class="page-header" data-toc-text="1.0.19" id="bizdays-1019">bizdays 1.0.19<a class="anchor" aria-label="anchor" href="#bizdays-1019"></a></h2>
+<h2 class="page-header" data-toc-text="1.0.19" id="bizdays-1019">bizdays 1.0.19<small>2026-11-29</small><a class="anchor" aria-label="anchor" href="#bizdays-1019"></a></h2>
 <ul><li><p>New function <code><a href="../reference/missing_bizdays.html">missing_bizdays()</a></code>: returns the business days missing in a sequence of dates (<a href="https://github.com/wilsonfreitas/R-bizdays/issues/67" class="external-link">#67</a>).</p></li>
 <li><p>BUG: <code><a href="../reference/bizdays.html">bizdays()</a></code> returned -1 instead of 0 when both dates fall in the same non-business stretch (e.g. Saturday to Sunday) with the adjustment used by the built-in calendars (<a href="https://github.com/wilsonfreitas/R-bizdays/issues/114" class="external-link">#114</a>).</p></li>
 <li><p>BUG: <code>POSIXct</code> dates were converted to <code>Date</code> in UTC, ignoring their time zone, so a date-time near midnight or in a time zone far from UTC could become the wrong day (<a href="https://github.com/wilsonfreitas/R-bizdays/issues/109" class="external-link">#109</a>, <a href="https://github.com/wilsonfreitas/R-bizdays/issues/111" class="external-link">#111</a>).</p></li>
