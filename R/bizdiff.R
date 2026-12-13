@@ -32,7 +32,7 @@ bizdiff.default <- function(dates,
 #' @export
 bizdiff.Date <- function(dates, cal = bizdays.options$get("default.calendar")) {
   cal <- check_calendar(cal)
-  if (!any(dates >= cal$start.date & dates <= cal$end.date)) {
+  if (length(dates) > 0L && !any(dates >= cal$start.date & dates <= cal$end.date)) {
     stop("Given date out of range.")
   }
   if (length(dates) <= 1) {
