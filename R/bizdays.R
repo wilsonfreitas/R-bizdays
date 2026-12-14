@@ -57,6 +57,11 @@ bizdays.default <- function(from, to,
 bizdays.Date <- function(from, to,
                          cal = bizdays.options$get("default.calendar")) {
   to <- to_date(to)
+  # like R arithmetic, an empty operand gives an empty result (#131)
+  if (length(from) == 0L || length(to) == 0L) {
+    check_calendar(cal)
+    return(numeric(0))
+  }
   # ---
   if (all(is.na(to))) {
     return(rep(NA, max(length(to), length(from))))
